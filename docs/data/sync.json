@@ -1,15 +1,15 @@
 {
-  "syncedAt": "2026-12-02T17:57:24.788Z",
+  "syncedAt": "2026-12-06T11:20:46.446Z",
   "account": "letscareer.official",
   "verifiedUsername": "letscareer.official",
   "igUserId": "17841451879798020",
   "campaignKeyword": "",
   "startDate": "2026-01-01",
-  "mediaListed": 309,
-  "mediaCount": 312,
+  "mediaListed": 312,
+  "mediaCount": 315,
   "mediaRange": {
     "oldest": "2026-01-01",
-    "newest": "2026-12-02"
+    "newest": "2026-12-06"
   },
   "addedFromAds": 6,
   "mergedAdPosts": {
@@ -100,6 +100,10 @@
       "posts": 4
     },
     {
+      "error": "AD | (#100) The Media Insights API does not support the profile_visits metric for this media product type.",
+      "posts": 3
+    },
+    {
       "error": "AD | (#100) The Media Insights API does not support the follows metric for this media product type.",
       "posts": 3
     },
@@ -117,10 +121,6 @@
     },
     {
       "error": "AD | (#100) The Media Insights API does not support the shares metric for this media product type.",
-      "posts": 2
-    },
-    {
-      "error": "AD | (#100) The Media Insights API does not support the profile_visits metric for this media product type.",
       "posts": 2
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-06T11:20:46.446Z",
+  "syncedAt": "2026-12-07T03:53:17.937Z",
   "account": "letscareer.official",
   "verifiedUsername": "letscareer.official",
   "igUserId": "17841451879798020",
@@ -100,6 +100,10 @@
       "posts": 4
     },
     {
+      "error": "AD | (#100) The Media Insights API does not support the shares metric for this media product type.",
+      "posts": 3
+    },
+    {
       "error": "AD | (#100) The Media Insights API does not support the profile_visits metric for this media product type.",
       "posts": 3
     },
@@ -117,10 +121,6 @@
     },
     {
       "error": "AD | (#100) The Media Insights API does not support the comments metric for this media product type.",
-      "posts": 2
-    },
-    {
-      "error": "AD | (#100) The Media Insights API does not support the shares metric for this media product type.",
       "posts": 2
     }
   ]

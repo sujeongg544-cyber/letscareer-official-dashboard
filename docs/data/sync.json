@@ -1,17 +1,17 @@
 {
-  "syncedAt": "2026-12-08T07:57:14.174Z",
+  "syncedAt": "2026-12-09T07:17:18.033Z",
   "account": "letscareer.official",
   "verifiedUsername": "letscareer.official",
   "igUserId": "17841451879798020",
   "campaignKeyword": "",
   "startDate": "2026-01-01",
-  "mediaListed": 312,
-  "mediaCount": 315,
+  "mediaListed": 313,
+  "mediaCount": 317,
   "mediaRange": {
     "oldest": "2026-01-01",
-    "newest": "2026-12-06"
+    "newest": "2026-12-09"
   },
-  "addedFromAds": 6,
+  "addedFromAds": 7,
   "mergedAdPosts": {
     "count": 3,
     "sample": [
@@ -29,9 +29,9 @@
       }
     ]
   },
-  "adOnlyPosts": 3,
-  "adCount": 284,
-  "adsMatched": 12,
+  "adOnlyPosts": 4,
+  "adCount": 286,
+  "adsMatched": 14,
   "adsWithoutPost": 6,
   "adsUnmatched": 266,
   "unmatchedSample": [
@@ -62,7 +62,7 @@
     }
   ],
   "adPostsWithFollows": 0,
-  "adPosts": 6,
+  "adPosts": 7,
   "objectives": [
     "LINK_CLICKS / AUTOMATIC_OBJECTIVE",
     "LINK_CLICKS / LANDING_PAGE_VIEWS",
@@ -92,36 +92,36 @@
   },
   "insightErrors": [
     {
-      "error": "REELS | (#100) The Media Insights API does not support the follows metric for this media product type.",
-      "posts": 5
-    },
-    {
       "error": "REELS | (#100) The Media Insights API does not support the profile_visits metric for this media product type.",
       "posts": 4
     },
     {
+      "error": "REELS | (#100) The Media Insights API does not support the follows metric for this media product type.",
+      "posts": 4
+    },
+    {
       "error": "AD | (#100) The Media Insights API does not support the views metric for this media product type.",
-      "posts": 2
+      "posts": 1
     },
     {
       "error": "AD | (#100) The Media Insights API does not support the likes metric for this media product type.",
-      "posts": 2
+      "posts": 1
     },
     {
       "error": "AD | (#100) The Media Insights API does not support the comments metric for this media product type.",
-      "posts": 2
+      "posts": 1
     },
     {
       "error": "AD | (#100) The Media Insights API does not support the shares metric for this media product type.",
-      "posts": 2
+      "posts": 1
     },
     {
       "error": "AD | (#100) The Media Insights API does not support the profile_visits metric for this media product type.",
-      "posts": 2
+      "posts": 1
     },
     {
       "error": "AD | (#100) The Media Insights API does not support the follows metric for this media product type.",
-      "posts": 2
+      "posts": 1
     }
   ]
 }
